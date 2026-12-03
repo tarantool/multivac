@@ -10,7 +10,7 @@ jobs:
     strategy:
       matrix:
         repo: [ 'tarantool/tarantool']
-        branch: ['master', 'release/2.11', 'release/3.2', 'release/3.3', 'release/3.4']
+        branch: ['master', 'release/2.11', 'release/3.8', 'release/3.9']
     runs-on: ['self-hosted', 'multivac-crawler']
     env:
       LOG_STORAGE_BUCKET_URL: ${{ secrets.LOG_STORAGE_BUCKET_URL }}
